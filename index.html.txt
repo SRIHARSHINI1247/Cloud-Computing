@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Computing</title>
+</head>
+<body style="font-family: Arial; text-align:center; background-color:lightblue;">
+
+    <h1>Cloud Computing</h1>
+
+    <p>
+        Cloud computing provides services like storage,
+        servers, and software through the Internet.
+    </p>
+
+    <h2>Advantages</h2>
+
+    <ul style="display:inline-block; text-align:left;">
+        <li>Low Cost</li>
+        <li>Easy Access</li>
+        <li>Data Backup</li>
+        <li>High Security</li>
+    </ul>
+
+</body>
+</html>
